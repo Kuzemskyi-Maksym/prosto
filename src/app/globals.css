@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+:root {
+  --page: #f2f6f4;
+  --card: #ffffff;
+  --ink: #14211c;
+  --muted: #46574f;
+  --line: #a9bab1;
+  --primary: #0b5d46;
+  --on-primary: #ffffff;
+  --marker: #ffe45c;
+  --on-marker: #14211c;
+  --danger: #b3261e;
+  --on-danger: #ffffff;
+  font-size: 18px;
+}
+:root[data-large="true"] {
+  font-size: 23px;
+}
+:root[data-contrast="true"] {
+  --page: #000000;
+  --card: #000000;
+  --ink: #ffffff;
+  --muted: #ffffff;
+  --line: #ffffff;
+  --primary: #ffe45c;
+  --on-primary: #000000;
+  --on-marker: #000000;
+  --danger: #ffffff;
+  --on-danger: #a30000;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-danger: var(--danger);
+  --color-on-danger: var(--on-danger);
+  --font-sans: var(--font-golos), system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background: var(--page);
+    color: var(--ink);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  button, label.btn { cursor: pointer; }
+  h1, h2 { text-wrap: balance; line-height: 1.2; }
+  :focus-visible, label:has(:focus-visible) {
+    outline: 4px solid var(--ink);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3.5rem;
+    padding: 0.6rem 1rem;
+    border: 2px solid var(--primary);
+    border-radius: 0.9rem;
+    background: var(--card);
+    color: var(--primary);
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+  }
+  .btn:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+  /* The bottom bar: long Ukrainian words must fit even in large text. */
+  .bar .btn { padding-inline: 0.5rem; font-size: 1.05rem; }
+  .btn-primary { background: var(--primary); color: var(--on-primary); }
+  .chip {
+    min-height: 2.75rem;
+    padding: 0.25rem 0.8rem;
+    border: 2px solid var(--line);
+    border-radius: 0.7rem;
+    background: var(--card);
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .chip[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+  .link {
+    min-height: 2.75rem;
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  /* The same yellow marker in the checklist and in the letter: one fact, two places. */
+  .marker, mark.fact {
+    background: var(--marker);
+    color: var(--on-marker);
+    border-radius: 0.2rem;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .marker { min-height: 2.75rem; padding: 0.3rem 0.5rem; font-size: 1.15rem; font-weight: 700; text-align: left; }
+  mark.fact { padding: 0.05rem 0.15rem; font-weight: 600; }
+  mark.passage { background: none; color: inherit; }
+  mark[data-active] { text-decoration: underline 3px var(--primary); text-underline-offset: 0.3em; }
+
+  .steps { counter-reset: step; margin-top: 1rem; display: grid; gap: 0.9rem; }
+  .steps > li {
+    counter-increment: step;
+    position: relative;
+    display: grid;
+    justify-items: start;
+    gap: 0.5rem;
+    padding: 1rem 1.1rem 1rem 3.6rem;
+    border: 2px solid var(--line);
+    border-radius: 1rem;
+    background: var(--card);
+  }
+  .steps > li::before {
+    content: counter(step);
+    position: absolute;
+    left: 1.1rem;
+    top: 0.7rem;
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--primary);
+  }
+  .letter {
+    margin-top: 0.9rem;
+    padding: 1.1rem;
+    border: 2px solid var(--line);
+    border-radius: 1rem;
+    background: var(--card);
+    white-space: pre-wrap;
+    outline: none;
+  }
+
+  .sample { display: block; width: 100%; text-align: left; font-weight: 600; line-height: 1.3; }
+  .sample img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.5rem;
+    border: 2px solid var(--line);
+    border-radius: 0.6rem;
+  }
+  .sample:hover img { border-color: var(--primary); }
+  .sample:hover span { text-decoration: underline; }
+
+  .progress { margin-top: 1rem; height: 0.5rem; border-radius: 1rem; overflow: hidden; background: var(--line); }
+  .progress::after {
+    content: "";
+    display: block;
+    width: 35%;
+    height: 100%;
+    background: var(--primary);
+    animation: slide 1.6s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes slide {
+  to { transform: translateX(186%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .progress::after { animation: none; }
+}

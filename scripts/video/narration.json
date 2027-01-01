@@ -1,0 +1,133 @@
+[
+  {
+    "id": "letter",
+    "part": "Problem",
+    "heading": "What do I have to do? By when?",
+    "sentences": [
+      "This is a letter about heating.",
+      "It talks about arrears, reconciliation of settlements, and an accession agreement.",
+      "Every word is correct, and it is very hard to understand.",
+      "The person holding it has one question: what do I have to do, and by when?"
+    ]
+  },
+  {
+    "id": "stat",
+    "part": "Problem",
+    "heading": "",
+    "sentences": [
+      "In Ukraine's national survey of 2023, 74 percent of people aged 60 to 70 had low digital skills, or none.",
+      "For them, asking a chatbot is not an easy answer."
+    ]
+  },
+  {
+    "id": "solution",
+    "part": "Solution",
+    "heading": "Prosto means “simply”",
+    "sentences": [
+      "Prosto is Ukrainian for simply.",
+      "You show it a letter, and it tells you in everyday words what to do.",
+      "Think of it as a small holiday gift.",
+      "A grandchild opens it once on a grandparent's phone, sets the language and large text, and adds it to the home screen.",
+      "After that, there is one big button: take a photo of the letter."
+    ]
+  },
+  {
+    "id": "open",
+    "part": "Demo",
+    "heading": "A hard letter in, plain words out",
+    "sentences": [
+      "Here is the heating letter, as a ready sample.",
+      "One tap, and Prosto says what it is about: you owe money for two months of heating.",
+      "The letter is in Ukrainian, and the explanation can be in Ukrainian or English."
+    ],
+    "live": [
+      "Here is the heating letter. I give Prosto a photo of it.",
+      "Google Gemini reads the photo, and Prosto says what it is about: a debt for two months of heating.",
+      "The letter is in Ukrainian, and the explanation can be in Ukrainian or English."
+    ]
+  },
+  {
+    "id": "steps",
+    "part": "Demo",
+    "heading": "A short checklist with dates and sums",
+    "sentences": [
+      "Next comes a short checklist.",
+      "Each step is one action, with its date and its sum.",
+      "If the sum looks wrong, there is a date for asking the company to check it.",
+      "If it is right, there is a date for paying."
+    ]
+  },
+  {
+    "id": "source",
+    "part": "Demo",
+    "heading": "Tap a fact, see it in the letter",
+    "sentences": [
+      "Everything in yellow is copied from the letter.",
+      "Tap the sum, and Prosto shows exactly where it came from.",
+      "So a grandparent, or a worried daughter, can check it in a second."
+    ]
+  },
+  {
+    "id": "aloud",
+    "part": "Demo",
+    "heading": "Read aloud, or send to family",
+    "sentences": [
+      "One button reads the explanation aloud.",
+      "Another sends it to the family.",
+      "There is also large text and high contrast for tired eyes."
+    ]
+  },
+  {
+    "id": "scam",
+    "part": "Demo",
+    "heading": "Scam messages get a red warning",
+    "sentences": [
+      "Now a different message.",
+      "Your card is blocked, tell us the code from the SMS, and do not tell anyone.",
+      "Prosto shows a red banner: this looks like a scam.",
+      "It lists the warning signs, and it hides the phone numbers and demands from the message.",
+      "Instead, it gives safe steps, like calling the number on your own bank card."
+    ]
+  },
+  {
+    "id": "check",
+    "part": "Innovation",
+    "heading": "The AI writes. Ordinary code checks.",
+    "sentences": [
+      "The main idea is that Prosto does not trust its own AI.",
+      "A language model can invent a date, and for this user a wrong date can cost money.",
+      "So ordinary code compares every date, sum and phone number with the letter.",
+      "If the letter does not contain it, Prosto removes it.",
+      "Here, the draft has a wrong sum and a wrong date, and neither one reaches the screen."
+    ]
+  },
+  {
+    "id": "privacy",
+    "part": "Innovation",
+    "heading": "Honest about privacy",
+    "sentences": [
+      "Prosto does not store letters, and it does not log what they say.",
+      "The text does go to Google Gemini for the explanation, and the app says so openly."
+    ]
+  },
+  {
+    "id": "impact",
+    "part": "Impact and feasibility",
+    "heading": "Working today, in any phone browser",
+    "sentences": [
+      "Prosto is for grandparents, for people new to a country, and for anyone who finds official language hard.",
+      "It is a working web app, so there is nothing to install.",
+      "A pasted letter usually needs one model request, and a photo needs two.",
+      "Next, I want to test it with older people and add more languages."
+    ]
+  },
+  {
+    "id": "end",
+    "part": "Track",
+    "heading": "Prosto",
+    "sentences": [
+      "Prosto, for the track AI for People.",
+      "Show me the letter. I'll say it simply."
+    ]
+  }
+]
