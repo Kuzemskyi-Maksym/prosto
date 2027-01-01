@@ -70,6 +70,7 @@ The browser tests replace the model with fixed answers, so they do not measure t
 
 - The check proves that a date or sum is in the letter, not that it belongs to that step. That is why each one links to its place in the letter.
 - For photos, the check relies on the text Gemini read. A misread digit would pass, so the app asks users to compare with the paper.
+- When the letter and the explanation are in different languages, a few words sometimes stay untranslated.
 - Numbers written in an unusual way may be removed although they are correct. Vague wording such as "soon" is not checked.
 - Scam detection can miss a scam or flag an honest message.
 - Reading aloud needs a voice for the chosen language on the device.
