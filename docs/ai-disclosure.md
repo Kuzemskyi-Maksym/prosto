@@ -5,7 +5,7 @@ AI was used heavily in this project. This page says where.
 | Where | Tool | What it did |
 | --- | --- | --- |
 | Development | Claude Code (Anthropic, model Claude Opus 5.6) | Wrote the code, tests, documentation, sample letters and the video script from the author's written brief |
-| In the product | Google Gemini API (`gemini-3.8-flash`, with `gemini-3.5-flash-lite` as the fallback) | Reads text from photos and drafts the explanation |
+| In the product | Google Gemini API (`gemini-3.5-flash-lite`, with `gemini-3.8-flash` as the fallback) | Reads text from photos and drafts the explanation |
 | Sample explanations | Claude Code | The explanations of the four built-in samples were written in advance; they are not live Gemini output. The same fact check runs on them |
 | Video narration | Kokoro-82M, an open-source voice model run locally | Synthetic voice |
 

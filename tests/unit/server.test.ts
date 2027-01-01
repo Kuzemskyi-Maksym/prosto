@@ -31,6 +31,13 @@ describe("model calls", () => {
     await expect(explain("text", "uk", vi.fn<Generate>().mockRejectedValue(quota))).rejects.toMatchObject({ code: "quota" });
     expect(JSON.stringify(log.mock.calls)).not.toContain("СЕКРЕТНИЙ");
   });
+  it("asks the main model once more when both are briefly overloaded", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    const busy = new ApiError({ status: 503, message: "busy" });
+    const gen = vi.fn<Generate>().mockRejectedValueOnce(busy).mockRejectedValueOnce(busy).mockResolvedValueOnce(good);
+    expect((await explain("text", "uk", gen)).summary).toBe("Лист.");
+    expect(gen.mock.calls[2]![0]).toBe(gen.mock.calls[0]![0]);
+  });
   it("reports an unreadable photo", async () => {
     await expect(transcribe([], vi.fn<Generate>().mockResolvedValue("NO_TEXT"))).rejects.toMatchObject({ code: "unreadable" });
   });

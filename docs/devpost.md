@@ -41,7 +41,7 @@ Prosto does not trust its own AI. The model writes a draft, and then ordinary co
 
 ### How I built it
 
-Next.js 15, TypeScript and Tailwind on Vercel. Google Gemini (`gemini-3.8-flash`, with `gemini-3.5-flash-lite` as the fallback) reads photos and returns structured JSON, which is validated with zod. PDFs are read in the browser with pdf.js. The fact check and the scam rules are plain TypeScript with unit tests. Playwright tests cover the whole path from upload to checklist, plus automatic accessibility checks.
+Next.js 15, TypeScript and Tailwind on Vercel. Google Gemini (`gemini-3.5-flash-lite`, with `gemini-3.8-flash` as the fallback) reads photos and returns structured JSON, which is validated with zod. PDFs are read in the browser with pdf.js. The fact check and the scam rules are plain TypeScript with unit tests. Playwright tests cover the whole path from upload to checklist, plus automatic accessibility checks.
 
 ### Challenges
 
@@ -79,6 +79,6 @@ Claude Code wrote most of the code, tests and texts from my brief. Google Gemini
 
 ## Links
 
-- Live site: TODO after deployment
+- Live site: https://prosto-seven.vercel.app
 - Repository: https://github.com/Kuzemskyi-Maksym/prosto
 - Video: TODO after the YouTube upload

@@ -12,3 +12,6 @@ playwright-report/
 PROMPT.md
 .claude/
 *.stackdump
+
+.vercel
+.env*.local

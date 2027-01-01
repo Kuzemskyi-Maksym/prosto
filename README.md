@@ -4,7 +4,7 @@
 
 Prosto ("simply" in Ukrainian) is for grandparents, and for anyone who finds official language hard. Built for the 12 Days of AI hackathon, track **AI for People**.
 
-Live demo: LIVE_URL
+Live demo: https://prosto-seven.vercel.app
 
 | Home | Checklist | Where a fact comes from | Scam warning | Large text, high contrast |
 | --- | --- | --- | --- | --- |
